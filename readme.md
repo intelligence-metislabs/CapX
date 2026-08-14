@@ -1,5 +1,7 @@
 # CapX 🚀
 
+![Project Screenshot](screen3.png)
+
 CapX is a fast, lightweight, and modern Command Line Interface (CLI) tool designed for analyzing packet capture (.pcap / .pcapng) files. Powered by Python, dpkt, DuckDB, Typer, and Rich, CapX provides deep packet inspection, streaming analysis, SQL-based statistical analytics, Layer 7 intelligence, and anomaly detection without high memory overhead.
 
 ## Key Features
