@@ -32,8 +32,8 @@ CapX is a fast, lightweight, and modern Command Line Interface (CLI) tool design
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/capx.git
-cd capx
+git clone https://github.com/intelligence-metislabs/CapX.git
+cd CapX
 
 # Install in editable mode
 pip install -e .
